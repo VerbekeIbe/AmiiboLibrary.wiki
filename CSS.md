@@ -13,6 +13,6 @@ The defined regions are:
 * Utilities *(extra classes used to alter alignment or properties like borders, display, margin,...)*
 * Media queries *(used to make the website responsive to different screensizes)*
 
-*This example shows the start of the Utilities region*
-
 ![Example of a CSS Region](https://github.com/VerbekeIbe/Howest-project-1/blob/main/Documentation/img/CSS%20Regions.png)
+
+*This example shows the start of the Utilities region*
